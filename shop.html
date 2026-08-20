@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>店舗情報｜Green Table</title>
+<meta name="description" content="Green Tableの店舗情報です。住所・営業時間・定休日・アクセス方法をご案内します。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="index.html" class="logo">Green Table<span class="logo__sub">グリーンテーブル</span></a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="メニューを開閉する">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="サイト内ナビゲーション">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">トップ</a></li>
+        <li><a class="site-nav__link" href="menu.html">メニュー</a></li>
+        <li><a class="site-nav__link" href="shop.html">店舗情報</a></li>
+        <li><a class="site-nav__link" href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h1>店舗情報</h1>
+        <p>Green Tableの住所・営業時間・アクセス方法などをご案内します。</p>
+      </div>
+
+      <div class="shop-layout">
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th scope="row">店名</th>
+              <td>Green Table（グリーンテーブル）</td>
+            </tr>
+            <tr>
+              <th scope="row">住所</th>
+              <td>東京都緑ヶ丘市若葉町1-2-3 グリーンビル1F</td>
+            </tr>
+            <tr>
+              <th scope="row">電話番号</th>
+              <td>03-1234-5678</td>
+            </tr>
+            <tr>
+              <th scope="row">営業時間</th>
+              <td>11:00〜21:00（ラストオーダー 20:30）</td>
+            </tr>
+            <tr>
+              <th scope="row">定休日</th>
+              <td>毎週水曜日・第3木曜日</td>
+            </tr>
+            <tr>
+              <th scope="row">席数</th>
+              <td>24席（テーブル席18・カウンター席6）</td>
+            </tr>
+            <tr>
+              <th scope="row">お支払い方法</th>
+              <td>現金、各種クレジットカード、電子マネー</td>
+            </tr>
+            <tr>
+              <th scope="row">アクセス</th>
+              <td>みどり坂駅 東口より徒歩5分</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="map-placeholder">
+          <svg viewBox="0 0 400 260" aria-hidden="true" focusable="false">
+            <rect width="400" height="260" fill="#f1ede2"/>
+            <path d="M0 60H400M0 140H400M0 200H400" stroke="#e4dfd0" stroke-width="2"/>
+            <path d="M80 0V260M180 0V260M300 0V260" stroke="#e4dfd0" stroke-width="2"/>
+            <rect x="90" y="70" width="60" height="50" rx="4" fill="#e4ead9"/>
+            <rect x="200" y="150" width="70" height="45" rx="4" fill="#e4ead9"/>
+            <rect x="310" y="60" width="50" height="60" rx="4" fill="#e4ead9"/>
+            <path d="M190 90c0-16 13-29 29-29s29 13 29 29c0 22-29 46-29 46s-29-24-29-46z" fill="#c98a46"/>
+            <circle cx="219" cy="90" r="10" fill="#ffffff"/>
+          </svg>
+          <p class="map-placeholder__caption">地図はイメージです。詳しい道順はお電話にてお問い合わせください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      <p class="site-footer__logo">Green Table</p>
+      <p class="site-footer__meta">東京都緑ヶ丘市若葉町1-2-3 グリーンビル1F</p>
+      <p class="site-footer__meta">TEL 03-1234-5678 ／ 11:00〜21:00（水曜定休）</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+      <a href="index.html">トップ</a>
+      <a href="menu.html">メニュー</a>
+      <a href="shop.html">店舗情報</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+  </div>
+  <div class="container">
+    <p class="site-footer__copyright">この店舗は架空の店舗であり、ポートフォリオ用に制作されたサイトです。 &copy; 2026 Green Table</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
